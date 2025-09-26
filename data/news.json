@@ -1,0 +1,36 @@
+{
+  "news": [
+    {
+      "id": "n-001",
+      "title": "MoTA issues new FRA progress guidelines",
+      "source": "Press Information Bureau",
+      "date": "2025-09-20",
+      "link": "https://example.gov.in/mota-guidelines",
+      "summary": "Updated monitoring framework to accelerate verification and approval of FRA claims across states."
+    },
+    {
+      "id": "n-002",
+      "title": "Tripura conducts state-wide Gram Sabha meetings",
+      "source": "State Govt. Tripura",
+      "date": "2025-09-18",
+      "link": "https://example.gov.in/tripura-gram-sabha",
+      "summary": "Community verification initiatives underway to streamline Individual and Community Forest Rights."
+    },
+    {
+      "id": "n-003",
+      "title": "Odisha publishes FRA asset mapping update",
+      "source": "Dept. of ST & SC Dev., Odisha",
+      "date": "2025-09-15",
+      "link": "https://example.gov.in/odisha-asset-mapping",
+      "summary": "State releases latest asset mapping layers for Kalahandi and Mayurbhanj districts."
+    },
+    {
+      "id": "n-004",
+      "title": "Madhya Pradesh improves approval turnaround times",
+      "source": "State FRA Cell, MP",
+      "date": "2025-09-12",
+      "link": "https://example.gov.in/mp-approval-times",
+      "summary": "Balaghat and Mandla districts show notable improvements in pattas issuance speed."
+    }
+  ]
+}

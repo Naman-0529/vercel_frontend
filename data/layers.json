@@ -1,0 +1,21 @@
+{
+  "features": [
+    { "id": "mp-ifr-1", "stateCode": "MP", "type": "IFR", "coordinates": [23.8, 79.1] },
+    { "id": "mp-cr-1",  "stateCode": "MP", "type": "CR",  "coordinates": [22.9, 78.3] },
+    { "id": "mp-cfr-1", "stateCode": "MP", "type": "CFR", "coordinates": [23.2, 77.8] },
+
+    { "id": "od-ifr-1", "stateCode": "OD", "type": "IFR", "coordinates": [20.5, 84.8] },
+    { "id": "od-cr-1",  "stateCode": "OD", "type": "CR",  "coordinates": [21.1, 86.0] },
+    { "id": "od-cfr-1", "stateCode": "OD", "type": "CFR", "coordinates": [19.9, 83.6] },
+
+    { "id": "tr-ifr-1", "stateCode": "TR", "type": "IFR", "coordinates": [23.9, 91.5] },
+    { "id": "tr-cr-1",  "stateCode": "TR", "type": "CR",  "coordinates": [24.2, 91.8] },
+
+    { "id": "ts-ifr-1", "stateCode": "TS", "type": "IFR", "coordinates": [17.6, 79.3] },
+    { "id": "ts-cfr-1", "stateCode": "TS", "type": "CFR", "coordinates": [18.2, 80.2] },
+
+    { "id": "mp-asset-forest-1", "stateCode": "MP", "type": "ASSET_FOREST", "coordinates": [23.6, 78.7] },
+    { "id": "od-asset-water-1",  "stateCode": "OD", "type": "ASSET_WATER",  "coordinates": [20.8, 85.8] },
+    { "id": "ts-asset-agri-1",   "stateCode": "TS", "type": "ASSET_AGRI",   "coordinates": [18.0, 79.0] }
+  ]
+}

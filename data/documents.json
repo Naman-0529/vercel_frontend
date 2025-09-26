@@ -1,0 +1,41 @@
+{
+  "documents": [
+    {
+      "id": "doc-001",
+      "fileName": "IFR_Application_Baihar_001.pdf",
+      "stateCode": "MP",
+      "villageId": "MP-BAL-001",
+      "status": "processed",
+      "uploadedAt": "2025-09-18T10:00:00Z",
+      "ocrText": "Applicant: Ramesh Kumar\nVillage: Baihar\nClaim Type: IFR\nArea: 2.3 ha\n...",
+      "entities": [
+        {"type": "PERSON", "text": "Ramesh Kumar"},
+        {"type": "PLACE", "text": "Baihar"},
+        {"type": "TYPE", "text": "IFR"}
+      ]
+    },
+    {
+      "id": "doc-002",
+      "fileName": "CFR_Resolution_Mandla_2025_09.pdf",
+      "stateCode": "MP",
+      "villageId": "MP-MAN-002",
+      "status": "queued",
+      "uploadedAt": "2025-09-22T08:30:00Z",
+      "ocrText": "",
+      "entities": []
+    },
+    {
+      "id": "doc-003",
+      "fileName": "CR_Submission_Bhawanipatna_24.pdf",
+      "stateCode": "OD",
+      "villageId": "OD-KAL-003",
+      "status": "processed",
+      "uploadedAt": "2025-09-21T14:45:00Z",
+      "ocrText": "Community Rights Submission for Bhawanipatna ...",
+      "entities": [
+        {"type": "PLACE", "text": "Bhawanipatna"},
+        {"type": "TYPE", "text": "CR"}
+      ]
+    }
+  ]
+}

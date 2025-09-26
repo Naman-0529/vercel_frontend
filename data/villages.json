@@ -1,0 +1,82 @@
+{
+  "villages": [
+    {
+      "id": "MP-BAL-001",
+      "state": "Madhya Pradesh",
+      "stateCode": "MP",
+      "district": "Balaghat",
+      "districtCode": "BAL",
+      "name": "Baihar",
+      "coordinates": { "lat": 22.113, "lng": 80.549 },
+      "claims": { "total": 320, "approved": 210, "pending": 110 },
+      "assets": { "agricultureAreaSqKm": 12.4, "forestCoverSqKm": 35.7, "waterBodiesSqKm": 1.2 },
+      "status": "Approved",
+      "assetTypes": ["Agriculture", "Forest", "Water" ]
+    },
+    {
+      "id": "MP-MAN-002",
+      "state": "Madhya Pradesh",
+      "stateCode": "MP",
+      "district": "Mandla",
+      "districtCode": "MAN",
+      "name": "Nainpur",
+      "coordinates": { "lat": 22.431, "lng": 80.120 },
+      "claims": { "total": 210, "approved": 140, "pending": 70 },
+      "assets": { "agricultureAreaSqKm": 9.2, "forestCoverSqKm": 28.1, "waterBodiesSqKm": 0.6 },
+      "status": "Pending",
+      "assetTypes": ["Agriculture", "Forest" ]
+    },
+    {
+      "id": "OD-KAL-003",
+      "state": "Odisha",
+      "stateCode": "OD",
+      "district": "Kalahandi",
+      "districtCode": "KAL",
+      "name": "Bhawanipatna",
+      "coordinates": { "lat": 19.907, "lng": 83.166 },
+      "claims": { "total": 410, "approved": 260, "pending": 150 },
+      "assets": { "agricultureAreaSqKm": 15.2, "forestCoverSqKm": 22.3, "waterBodiesSqKm": 2.1 },
+      "status": "Approved",
+      "assetTypes": ["Agriculture", "Forest", "Water" ]
+    },
+    {
+      "id": "OD-MAY-004",
+      "state": "Odisha",
+      "stateCode": "OD",
+      "district": "Mayurbhanj",
+      "districtCode": "MAY",
+      "name": "Baripada",
+      "coordinates": { "lat": 21.938, "lng": 86.724 },
+      "claims": { "total": 280, "approved": 170, "pending": 110 },
+      "assets": { "agricultureAreaSqKm": 8.7, "forestCoverSqKm": 31.9, "waterBodiesSqKm": 0.9 },
+      "status": "Pending",
+      "assetTypes": ["Forest" ]
+    },
+    {
+      "id": "TR-WTR-005",
+      "state": "Tripura",
+      "stateCode": "TR",
+      "district": "West Tripura",
+      "districtCode": "WTR",
+      "name": "Jirania",
+      "coordinates": { "lat": 23.804, "lng": 91.420 },
+      "claims": { "total": 150, "approved": 90, "pending": 60 },
+      "assets": { "agricultureAreaSqKm": 5.4, "forestCoverSqKm": 12.6, "waterBodiesSqKm": 0.5 },
+      "status": "Approved",
+      "assetTypes": ["Agriculture", "Forest" ]
+    },
+    {
+      "id": "TS-ADL-006",
+      "state": "Telangana",
+      "stateCode": "TS",
+      "district": "Adilabad",
+      "districtCode": "ADL",
+      "name": "Kagaznagar",
+      "coordinates": { "lat": 19.331, "lng": 79.466 },
+      "claims": { "total": 180, "approved": 110, "pending": 70 },
+      "assets": { "agricultureAreaSqKm": 7.3, "forestCoverSqKm": 18.8, "waterBodiesSqKm": 0.8 },
+      "status": "Pending",
+      "assetTypes": ["Agriculture", "Forest", "Water" ]
+    }
+  ]
+}

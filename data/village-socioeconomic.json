@@ -1,0 +1,201 @@
+{
+  "villages": {
+    "MP_001": {
+      "village_id": "MP_001",
+      "name": "Khargone Village",
+      "district": "Khargone",
+      "state": "MP",
+      "coordinates": [21.8234, 75.6102],
+      "demographics": {
+        "total_population": 1250,
+        "tribal_population": 890,
+        "households": 245,
+        "literacy_rate": 42.5,
+        "bpl_households": 156,
+        "pvtg_families": 23
+      },
+      "infrastructure": {
+        "road_connectivity": false,
+        "electricity": true,
+        "piped_water": false,
+        "healthcare_distance_km": 15,
+        "school_distance_km": 3,
+        "bank_distance_km": 12
+      },
+      "economic_profile": {
+        "primary_occupation": "agriculture_forestry",
+        "average_income": 85000,
+        "employment_rate": 65.2,
+        "seasonal_migration": true,
+        "crop_types": ["rice", "wheat", "minor_millets"],
+        "livestock_ownership": 78.5
+      },
+      "environmental": {
+        "forest_cover_percent": 85,
+        "water_scarcity": true,
+        "drought_prone": true,
+        "soil_quality": "medium",
+        "biodiversity_index": 8.2
+      },
+      "fra_claims": {
+        "total_claims": 89,
+        "approved_claims": 56,
+        "pending_claims": 25,
+        "rejected_claims": 8,
+        "total_area_hectares": 234.5,
+        "approved_area_hectares": 156.8
+      }
+    },
+    "MP_002": {
+      "village_id": "MP_002",
+      "name": "Dhar Forest Village",
+      "district": "Dhar",
+      "state": "MP",
+      "coordinates": [22.5985, 75.2975],
+      "demographics": {
+        "total_population": 890,
+        "tribal_population": 712,
+        "households": 178,
+        "literacy_rate": 38.2,
+        "bpl_households": 134,
+        "pvtg_families": 45
+      },
+      "infrastructure": {
+        "road_connectivity": true,
+        "electricity": false,
+        "piped_water": false,
+        "healthcare_distance_km": 8,
+        "school_distance_km": 2,
+        "bank_distance_km": 8
+      },
+      "economic_profile": {
+        "primary_occupation": "forestry_agriculture",
+        "average_income": 72000,
+        "employment_rate": 58.9,
+        "seasonal_migration": true,
+        "crop_types": ["maize", "soybean", "forest_produce"],
+        "livestock_ownership": 82.1
+      },
+      "environmental": {
+        "forest_cover_percent": 92,
+        "water_scarcity": false,
+        "drought_prone": false,
+        "soil_quality": "good",
+        "biodiversity_index": 9.1
+      },
+      "fra_claims": {
+        "total_claims": 67,
+        "approved_claims": 48,
+        "pending_claims": 15,
+        "rejected_claims": 4,
+        "total_area_hectares": 189.3,
+        "approved_area_hectares": 142.7
+      }
+    },
+    "OD_001": {
+      "village_id": "OD_001",
+      "name": "Mayurbhanj Tribal Village",
+      "district": "Mayurbhanj",
+      "state": "OD",
+      "coordinates": [21.9288, 86.7378],
+      "demographics": {
+        "total_population": 1450,
+        "tribal_population": 1305,
+        "households": 298,
+        "literacy_rate": 35.8,
+        "bpl_households": 201,
+        "pvtg_families": 67
+      },
+      "infrastructure": {
+        "road_connectivity": false,
+        "electricity": true,
+        "piped_water": false,
+        "healthcare_distance_km": 22,
+        "school_distance_km": 5,
+        "bank_distance_km": 18
+      },
+      "economic_profile": {
+        "primary_occupation": "forest_collection",
+        "average_income": 68000,
+        "employment_rate": 52.3,
+        "seasonal_migration": true,
+        "crop_types": ["paddy", "finger_millet", "forest_produce"],
+        "livestock_ownership": 71.2
+      },
+      "environmental": {
+        "forest_cover_percent": 88,
+        "water_scarcity": true,
+        "drought_prone": true,
+        "soil_quality": "poor",
+        "biodiversity_index": 8.7
+      },
+      "fra_claims": {
+        "total_claims": 112,
+        "approved_claims": 78,
+        "pending_claims": 28,
+        "rejected_claims": 6,
+        "total_area_hectares": 298.7,
+        "approved_area_hectares": 201.4
+      }
+    },
+    "TR_001": {
+      "village_id": "TR_001",
+      "name": "Tripura Hills Village",
+      "district": "Dhalai",
+      "state": "TR",
+      "coordinates": [23.8315, 91.8687],
+      "demographics": {
+        "total_population": 678,
+        "tribal_population": 589,
+        "households": 134,
+        "literacy_rate": 48.9,
+        "bpl_households": 89,
+        "pvtg_families": 12
+      },
+      "infrastructure": {
+        "road_connectivity": true,
+        "electricity": true,
+        "piped_water": true,
+        "healthcare_distance_km": 6,
+        "school_distance_km": 1,
+        "bank_distance_km": 4
+      },
+      "economic_profile": {
+        "primary_occupation": "agriculture_horticulture",
+        "average_income": 125000,
+        "employment_rate": 72.8,
+        "seasonal_migration": false,
+        "crop_types": ["rice", "rubber", "pineapple"],
+        "livestock_ownership": 65.4
+      },
+      "environmental": {
+        "forest_cover_percent": 76,
+        "water_scarcity": false,
+        "drought_prone": false,
+        "soil_quality": "good",
+        "biodiversity_index": 7.8
+      },
+      "fra_claims": {
+        "total_claims": 45,
+        "approved_claims": 38,
+        "pending_claims": 5,
+        "rejected_claims": 2,
+        "total_area_hectares": 123.6,
+        "approved_area_hectares": 105.2
+      }
+    }
+  },
+  "data_sources": {
+    "census_2011": "Population and demographic data",
+    "fra_monitoring_2023": "Forest Rights Act claims data",
+    "nrega_mis": "Employment and migration data",
+    "pmkisan_portal": "Farmer registration data",
+    "jjm_dashboard": "Water supply infrastructure data"
+  },
+  "last_updated": "2024-01-15T10:30:00Z",
+  "data_quality": {
+    "completeness": 85.2,
+    "accuracy": 92.1,
+    "timeliness": 78.9
+  }
+}

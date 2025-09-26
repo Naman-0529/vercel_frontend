@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "stateCode": "MP", "type": "IFR" },
+      "geometry": { "type": "Polygon", "coordinates": [[[78.2,23.5],[78.4,23.5],[78.4,23.7],[78.2,23.7],[78.2,23.5]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "stateCode": "MP", "type": "CR" },
+      "geometry": { "type": "Polygon", "coordinates": [[[77.8,23.1],[78.0,23.1],[78.0,23.3],[77.8,23.3],[77.8,23.1]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "stateCode": "MP", "type": "CFR" },
+      "geometry": { "type": "Polygon", "coordinates": [[[78.6,23.0],[78.9,23.0],[78.9,23.2],[78.6,23.2],[78.6,23.0]]] }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "stateCode": "OD", "type": "IFR" },
+      "geometry": { "type": "Polygon", "coordinates": [[[84.5,20.5],[84.7,20.5],[84.7,20.7],[84.5,20.7],[84.5,20.5]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "stateCode": "OD", "type": "CR" },
+      "geometry": { "type": "Polygon", "coordinates": [[[85.8,21.0],[86.0,21.0],[86.0,21.2],[85.8,21.2],[85.8,21.0]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "stateCode": "OD", "type": "CFR" },
+      "geometry": { "type": "Polygon", "coordinates": [[[83.5,19.8],[83.7,19.8],[83.7,20.0],[83.5,20.0],[83.5,19.8]]] }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "stateCode": "TR", "type": "IFR" },
+      "geometry": { "type": "Polygon", "coordinates": [[[91.4,23.8],[91.6,23.8],[91.6,24.0],[91.4,24.0],[91.4,23.8]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "stateCode": "TS", "type": "IFR" },
+      "geometry": { "type": "Polygon", "coordinates": [[[79.0,17.6],[79.2,17.6],[79.2,17.8],[79.0,17.8],[79.0,17.6]]] }
+    }
+  ]
+}

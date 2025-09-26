@@ -1,0 +1,28 @@
+{
+  "states": [
+    {
+      "code": "MP",
+      "name": "Madhya Pradesh",
+      "bounds": [[21.0, 74.0], [26.8, 82.0]],
+      "centroid": [23.5, 78.5]
+    },
+    {
+      "code": "OD",
+      "name": "Odisha",
+      "bounds": [[18.5, 81.5], [22.8, 87.0]],
+      "centroid": [20.6, 84.6]
+    },
+    {
+      "code": "TR",
+      "name": "Tripura",
+      "bounds": [[23.0, 91.0], [24.6, 92.4]],
+      "centroid": [23.9, 91.6]
+    },
+    {
+      "code": "TS",
+      "name": "Telangana",
+      "bounds": [[15.8, 77.0], [19.0, 81.3]],
+      "centroid": [17.8, 79.2]
+    }
+  ]
+}

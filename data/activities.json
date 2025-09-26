@@ -1,0 +1,58 @@
+{
+  "activities": [
+    {
+      "id": "act-001",
+      "timestamp": "2025-09-22T09:30:00Z",
+      "title": "IFR claims approved in Balaghat",
+      "details": "45 individual forest rights claims approved in Baihar, Balaghat (MP)",
+      "stateCode": "MP",
+      "districtCode": "BAL",
+      "type": "approval"
+    },
+    {
+      "id": "act-002",
+      "timestamp": "2025-09-22T08:10:00Z",
+      "title": "Asset mapping completed for Kalahandi",
+      "details": "Updated land use and water body layers for Bhawanipatna (OD)",
+      "stateCode": "OD",
+      "districtCode": "KAL",
+      "type": "asset"
+    },
+    {
+      "id": "act-003",
+      "timestamp": "2025-09-21T17:45:00Z",
+      "title": "Gram Sabha meeting scheduled",
+      "details": "Community verification meeting in Nainpur, Mandla (MP)",
+      "stateCode": "MP",
+      "districtCode": "MAN",
+      "type": "event"
+    },
+    {
+      "id": "act-004",
+      "timestamp": "2025-09-21T12:20:00Z",
+      "title": "New IFR claims submitted",
+      "details": "24 new claims filed in Baripada, Mayurbhanj (OD)",
+      "stateCode": "OD",
+      "districtCode": "MAY",
+      "type": "submission"
+    },
+    {
+      "id": "act-005",
+      "timestamp": "2025-09-20T15:00:00Z",
+      "title": "Water resource mapping",
+      "details": "Updated water bodies inventory for Jirania, West Tripura (TR)",
+      "stateCode": "TR",
+      "districtCode": "WTR",
+      "type": "asset"
+    },
+    {
+      "id": "act-006",
+      "timestamp": "2025-09-19T10:15:00Z",
+      "title": "District-level review meeting",
+      "details": "Progress review for Adilabad FRA claims (TS)",
+      "stateCode": "TS",
+      "districtCode": "ADL",
+      "type": "event"
+    }
+  ]
+}

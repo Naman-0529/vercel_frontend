@@ -1,0 +1,42 @@
+{
+  "states": [
+    {
+      "code": "MP",
+      "name": "Madhya Pradesh",
+      "districts": [
+        { "name": "Balaghat", "code": "BAL" },
+        { "name": "Mandla", "code": "MAN" },
+        { "name": "Dindori", "code": "DIN" }
+      ],
+      "stats": { "totalClaims": 4200, "approvedPattas": 2800, "pending": 1400 }
+    },
+    {
+      "code": "OD",
+      "name": "Odisha",
+      "districts": [
+        { "name": "Kalahandi", "code": "KAL" },
+        { "name": "Mayurbhanj", "code": "MAY" },
+        { "name": "Malkangiri", "code": "MAL" }
+      ],
+      "stats": { "totalClaims": 3600, "approvedPattas": 2300, "pending": 1300 }
+    },
+    {
+      "code": "TR",
+      "name": "Tripura",
+      "districts": [
+        { "name": "West Tripura", "code": "WTR" },
+        { "name": "Dhalai", "code": "DHL" }
+      ],
+      "stats": { "totalClaims": 1200, "approvedPattas": 700, "pending": 500 }
+    },
+    {
+      "code": "TS",
+      "name": "Telangana",
+      "districts": [
+        { "name": "Adilabad", "code": "ADL" },
+        { "name": "Khammam", "code": "KHM" }
+      ],
+      "stats": { "totalClaims": 1456, "approvedPattas": 900, "pending": 556 }
+    }
+  ]
+}

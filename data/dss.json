@@ -1,0 +1,44 @@
+{
+  "national": {
+    "hotspots": [
+      { "stateCode": "MP", "district": "Balaghat", "priority": 87 },
+      { "stateCode": "OD", "district": "Kalahandi", "priority": 82 },
+      { "stateCode": "TS", "district": "Adilabad", "priority": 74 }
+    ],
+    "criteria": [
+      { "key": "pending_rate", "label": "High Pending Rate", "weight": 0.4 },
+      { "key": "low_approval", "label": "Low Approval", "weight": 0.35 },
+      { "key": "asset_gap", "label": "Asset Gap", "weight": 0.25 }
+    ]
+  },
+  "states": {
+    "MP": {
+      "schemes": [
+        { "name": "Land Development", "eligible": 68, "priority": 0.78 },
+        { "name": "Water Resource", "eligible": 52, "priority": 0.71 },
+        { "name": "Afforestation", "eligible": 81, "priority": 0.84 }
+      ]
+    },
+    "OD": {
+      "schemes": [
+        { "name": "Land Development", "eligible": 59, "priority": 0.66 },
+        { "name": "Water Resource", "eligible": 73, "priority": 0.82 },
+        { "name": "Afforestation", "eligible": 64, "priority": 0.69 }
+      ]
+    },
+    "TR": {
+      "schemes": [
+        { "name": "Land Development", "eligible": 22, "priority": 0.48 },
+        { "name": "Water Resource", "eligible": 35, "priority": 0.52 },
+        { "name": "Afforestation", "eligible": 41, "priority": 0.57 }
+      ]
+    },
+    "TS": {
+      "schemes": [
+        { "name": "Land Development", "eligible": 44, "priority": 0.58 },
+        { "name": "Water Resource", "eligible": 39, "priority": 0.55 },
+        { "name": "Afforestation", "eligible": 62, "priority": 0.72 }
+      ]
+    }
+  }
+}

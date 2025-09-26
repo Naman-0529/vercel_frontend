@@ -1,0 +1,264 @@
+{
+  "schemes": {
+    "PM_KISAN": {
+      "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "description": "Income support scheme for small and marginal farmers",
+      "benefit": "₹6,000 per year in three installments",
+      "ministry": "Ministry of Agriculture and Farmers Welfare",
+      "eligibility_rules": {
+        "primary": [
+          {
+            "rule_id": "PK_001",
+            "condition": "claim_status",
+            "operator": "equals",
+            "value": "approved",
+            "weight": 0.4,
+            "description": "Must have approved FRA claim"
+          },
+          {
+            "rule_id": "PK_002",
+            "condition": "land_area",
+            "operator": "less_than_equal",
+            "value": 2.0,
+            "weight": 0.3,
+            "description": "Land holding should be ≤ 2 hectares"
+          },
+          {
+            "rule_id": "PK_003",
+            "condition": "claim_type",
+            "operator": "in",
+            "value": ["individual", "community"],
+            "weight": 0.3,
+            "description": "Individual or community forest rights"
+          }
+        ],
+        "secondary": [
+          {
+            "rule_id": "PK_004",
+            "condition": "income_level",
+            "operator": "less_than",
+            "value": 200000,
+            "weight": 0.2,
+            "description": "Annual income below ₹2 lakh"
+          },
+          {
+            "rule_id": "PK_005",
+            "condition": "bank_account",
+            "operator": "equals",
+            "value": true,
+            "weight": 0.1,
+            "description": "Must have bank account"
+          }
+        ],
+        "exclusions": [
+          {
+            "rule_id": "PK_EX_001",
+            "condition": "government_employee",
+            "operator": "equals",
+            "value": true,
+            "description": "Government employees excluded"
+          }
+        ]
+      },
+      "priority_factors": {
+        "high": ["tribal_area", "drought_prone", "low_income"],
+        "medium": ["marginal_farmer", "single_crop"],
+        "low": ["irrigated_land", "multiple_crops"]
+      }
+    },
+    "JAL_JEEVAN_MISSION": {
+      "name": "Jal Jeevan Mission",
+      "description": "Providing functional household tap connections to every rural household",
+      "benefit": "Piped water supply connection",
+      "ministry": "Ministry of Jal Shakti",
+      "eligibility_rules": {
+        "primary": [
+          {
+            "rule_id": "JJ_001",
+            "condition": "claim_status",
+            "operator": "equals",
+            "value": "approved",
+            "weight": 0.5,
+            "description": "Must have approved FRA claim"
+          },
+          {
+            "rule_id": "JJ_002",
+            "condition": "water_access",
+            "operator": "equals",
+            "value": false,
+            "weight": 0.3,
+            "description": "No existing piped water connection"
+          },
+          {
+            "rule_id": "JJ_003",
+            "condition": "village_type",
+            "operator": "equals",
+            "value": "rural",
+            "weight": 0.2,
+            "description": "Must be in rural area"
+          }
+        ],
+        "secondary": [
+          {
+            "rule_id": "JJ_004",
+            "condition": "water_source_distance",
+            "operator": "greater_than",
+            "value": 500,
+            "weight": 0.3,
+            "description": "Water source more than 500m away"
+          },
+          {
+            "rule_id": "JJ_005",
+            "condition": "household_size",
+            "operator": "greater_than",
+            "value": 4,
+            "weight": 0.2,
+            "description": "Household size more than 4 members"
+          }
+        ]
+      },
+      "priority_factors": {
+        "high": ["water_scarce_area", "tribal_village", "remote_location"],
+        "medium": ["seasonal_water_shortage", "groundwater_depletion"],
+        "low": ["existing_infrastructure", "urban_proximity"]
+      }
+    },
+    "MGNREGA": {
+      "name": "MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act)",
+      "description": "Guaranteed 100 days of wage employment per household",
+      "benefit": "100 days guaranteed employment at minimum wages",
+      "ministry": "Ministry of Rural Development",
+      "eligibility_rules": {
+        "primary": [
+          {
+            "rule_id": "MG_001",
+            "condition": "claim_status",
+            "operator": "in",
+            "value": ["approved", "pending"],
+            "weight": 0.3,
+            "description": "FRA claim approved or pending"
+          },
+          {
+            "rule_id": "MG_002",
+            "condition": "employment_status",
+            "operator": "equals",
+            "value": "unemployed_underemployed",
+            "weight": 0.4,
+            "description": "Unemployed or underemployed"
+          },
+          {
+            "rule_id": "MG_003",
+            "condition": "village_type",
+            "operator": "equals",
+            "value": "rural",
+            "weight": 0.3,
+            "description": "Must be in rural area"
+          }
+        ],
+        "secondary": [
+          {
+            "rule_id": "MG_004",
+            "condition": "bpl_status",
+            "operator": "equals",
+            "value": true,
+            "weight": 0.4,
+            "description": "Below Poverty Line household"
+          },
+          {
+            "rule_id": "MG_005",
+            "condition": "seasonal_migration",
+            "operator": "equals",
+            "value": true,
+            "weight": 0.3,
+            "description": "History of seasonal migration for work"
+          }
+        ]
+      },
+      "priority_factors": {
+        "high": ["drought_affected", "tribal_area", "high_unemployment"],
+        "medium": ["seasonal_employment", "agriculture_dependent"],
+        "low": ["industrial_area", "service_sector_jobs"]
+      }
+    },
+    "DAJGUA": {
+      "name": "DAJGUA (Development of Particularly Vulnerable Tribal Groups)",
+      "description": "Comprehensive development of Particularly Vulnerable Tribal Groups",
+      "benefit": "Housing, livelihood, education, and healthcare support",
+      "ministry": "Ministry of Tribal Affairs",
+      "eligibility_rules": {
+        "primary": [
+          {
+            "rule_id": "DA_001",
+            "condition": "tribal_category",
+            "operator": "equals",
+            "value": "PVTG",
+            "weight": 0.6,
+            "description": "Must belong to Particularly Vulnerable Tribal Group"
+          },
+          {
+            "rule_id": "DA_002",
+            "condition": "claim_status",
+            "operator": "in",
+            "value": ["approved", "pending"],
+            "weight": 0.4,
+            "description": "FRA claim approved or pending"
+          }
+        ],
+        "secondary": [
+          {
+            "rule_id": "DA_003",
+            "condition": "literacy_rate",
+            "operator": "less_than",
+            "value": 50,
+            "weight": 0.3,
+            "description": "Village literacy rate below 50%"
+          },
+          {
+            "rule_id": "DA_004",
+            "condition": "healthcare_access",
+            "operator": "greater_than",
+            "value": 10,
+            "weight": 0.2,
+            "description": "Healthcare facility more than 10km away"
+          },
+          {
+            "rule_id": "DA_005",
+            "condition": "road_connectivity",
+            "operator": "equals",
+            "value": false,
+            "weight": 0.2,
+            "description": "No all-weather road connectivity"
+          }
+        ]
+      },
+      "priority_factors": {
+        "high": ["isolated_settlement", "no_basic_amenities", "traditional_occupation"],
+        "medium": ["partial_infrastructure", "mixed_population"],
+        "low": ["good_connectivity", "developed_area"]
+      }
+    }
+  },
+  "rule_operators": {
+    "equals": "==",
+    "not_equals": "!=",
+    "greater_than": ">",
+    "less_than": "<",
+    "greater_than_equal": ">=",
+    "less_than_equal": "<=",
+    "in": "includes",
+    "not_in": "excludes",
+    "contains": "string_contains",
+    "regex": "regex_match"
+  },
+  "priority_weights": {
+    "high": 1.0,
+    "medium": 0.6,
+    "low": 0.3
+  },
+  "thresholds": {
+    "eligibility_minimum": 0.6,
+    "priority_high": 0.8,
+    "priority_medium": 0.5,
+    "priority_low": 0.3
+  }
+}
